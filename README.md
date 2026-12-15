@@ -1,25 +1,33 @@
-# OR-Library Aircraft Landing Problem (ALP) Benchmark Instances
+# EMU427 Term Project (Group Tayyare): Multi-Start VNS for the Static Single- and Multi-Runway Aircraft Landing Problem
 
-Download all 13 standard benchmark files (`airland1.txt` through `airland13.txt`) into this folder via:
+Report: `EMU427_Tayar_Akin_Baslar_Altin.pdf`.
 
+## Repository layout
+- `src/vns_alp.py`: solver (Numba coupled-block decoder, multi-start VNS, experiment runners). `src/vns_alp_improved.py` is an alias.
+- `scripts/run_experiments.py`: runs baseline, tuning, ablation, schedules and the full benchmark.
+- `scripts/generate_tables_and_figures.py`: rebuilds Figures 1-5 (`figures/`) and `results/reproduced_tables.md`.
+- `scripts/download_data.py`: re-downloads OR-Library `airland1-13.txt` into `data/`.
+- `data/`: the 13 OR-Library instances.
+- `results/`: raw and summary CSVs used in the report.
+
+## Installation
 ```bash
-python scripts/download_data.py
+python -m venv .venv
+# Windows: .venv\Scripts\activate | Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-## Literature Best Known Solutions (BKS) Reference (`R = 1, 2, 3`)
+## Run one instance
+```bash
+python src/vns_alp.py --instance airland8 --runways 1 --seed 42
+```
 
-| Instance | Aircraft ($N$) | $R = 1$ BKS | $R = 2$ BKS | $R = 3$ BKS | Primary Literature Provenance |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| `airland1.txt` | 10 | 700.00 | 90.00 | 0.00 | Beasley et al. (2000) |
-| `airland2.txt` | 15 | 1,480.00 | 210.00 | 0.00 | Beasley et al. (2000) |
-| `airland3.txt` | 20 | 820.00 | 60.00 | 0.00 | Beasley et al. (2000) |
-| `airland4.txt` | 20 | 2,520.00 | 640.00 | 130.00 | Beasley et al. (2000) |
-| `airland5.txt` | 20 | 3,100.00 | 650.00 | 170.00 | Beasley et al. (2000) |
-| `airland6.txt` | 30 | 24,442.00 | 554.00 | 0.00 | Beasley et al. (2000) |
-| `airland7.txt` | 44 | 1,550.00 | 0.00 | 0.00 | Beasley et al. (2000) |
-| `airland8.txt` | 50 | 1,950.00 | 135.00 | 0.00 | Beasley et al. (2000) |
-| `airland9.txt` | 100 | 5,611.70 | 444.10 | 75.75 | Pinol & Beasley (2006) |
-| `airland10.txt` | 150 | 12,292.20 | 1,141.73 | 205.21 | Salehipour et al. (2013) ($R=1$); Awasthi et al. (2013) ($R=2,3$) |
-| `airland11.txt` | 200 | 12,418.32 | 1,335.95 | 253.15 | Salehipour et al. (2013) ($R=1$); Faye (2015) ($R=2$); Awasthi et al. (2013) ($R=3$) |
-| `airland12.txt` | 250 | 16,122.18 | 1,663.36 | 233.49 | Salehipour et al. (2013) ($R=1$); Awasthi et al. (2013) ($R=2,3$) |
-| `airland13.txt` | 500 | 37,064.11 | 3,920.39 | 712.81 | Faye (2015) ($R=1$); Awasthi et al. (2013) ($R=2,3$) |
+## Reproduce the report (run from repo root)
+```bash
+python scripts/run_experiments.py --experiment baseline
+python scripts/run_experiments.py --experiment tuning
+python scripts/run_experiments.py --experiment ablation
+python scripts/run_experiments.py --experiment schedules
+python scripts/run_experiments.py --experiment full
+python scripts/generate_tables_and_figures.py
+```
