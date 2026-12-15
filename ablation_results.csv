@@ -1,0 +1,16 @@
+Instance,R,Seeds,Variant,BKS,Best,Mean,SD,BKS_Hits,Time_s
+airland6,2,5,Full VNS,554.0,554.0,554.0,0.0,5/5,1.133
+airland6,2,5,w/o Or-Opt (N4),554.0,554.0,554.0,0.0,5/5,0.8573
+airland6,2,5,w/o 2-Opt (N5),554.0,554.0,554.0,0.0,5/5,0.7399
+airland6,2,5,w/o Ruin-Recreate,554.0,554.0,554.0,0.0,5/5,1.023
+airland6,2,5,Single-Start (n_starts=1),554.0,554.0,554.0,0.0,5/5,0.2966
+airland9,2,5,Full VNS,444.1,444.1,444.19,0.21,4/5,2.6427
+airland9,2,5,w/o Or-Opt (N4),444.1,444.1,444.1,0.0,5/5,2.2727
+airland9,2,5,w/o 2-Opt (N5),444.1,444.1,444.1,0.0,5/5,2.1186
+airland9,2,5,w/o Ruin-Recreate,444.1,444.1,444.1,0.0,5/5,2.5149
+airland9,2,5,Single-Start (n_starts=1),444.1,444.1,445.42,2.71,3/5,0.8671
+airland8,1,10,Full VNS,1950.0,1950.0,1954.0,12.65,9/10,1.088
+airland8,1,10,w/o Or-Opt (N4),1950.0,1950.0,1978.0,48.94,7/10,0.8407
+airland8,1,10,w/o 2-Opt (N5),1950.0,1950.0,1950.0,0.0,10/10,0.7103
+airland8,1,10,w/o Ruin-Recreate,1950.0,1950.0,1966.0,34.06,8/10,1.0613
+airland8,1,10,Single-Start (n_starts=1),1950.0,1950.0,2009.0,92.31,6/10,0.4065
