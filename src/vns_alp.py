@@ -85,7 +85,7 @@ KNOWN_BKS: Dict[Tuple[str, int], float] = {
     ("airland9", 2): 444.10,    # Salehipour (2020)
     ("airland9", 3): 75.75,     # Pinol & Beasley (2006)
     ("airland10", 1): 12292.20, # Salehipour et al. (2013)
-    ("airland10", 2): 1141.73,  # Salehipour (2020)
+    ("airland10", 2): 1143.70,  # Salehipour (2020)
     ("airland10", 3): 205.21,   # Awasthi et al. (2013)
     ("airland11", 1): 12418.32, # Salehipour et al. (2013)
     ("airland11", 2): 1330.91,  # Salehipour (2020)
@@ -101,20 +101,20 @@ KNOWN_BKS: Dict[Tuple[str, int], float] = {
 KNOWN_BKS_SOURCES: Dict[Tuple[str, int], str] = {
     **{(f"airland{i}", r): "Beasley et al. (2000)" for i in range(1, 9) for r in (1, 2, 3)},
     ("airland9", 1): "Pinol & Beasley (2006)",
-    ("airland9", 2): "Pinol & Beasley (2006)",
+    ("airland9", 2): "Salehipour (2020)",
     ("airland9", 3): "Pinol & Beasley (2006)",
     ("airland10", 1): "Salehipour et al. (2013)",
-    ("airland10", 2): "Awasthi et al. (2013)",
+    ("airland10", 2): "Salehipour (2020)",
     ("airland10", 3): "Awasthi et al. (2013)",
     ("airland11", 1): "Salehipour et al. (2013)",
-    ("airland11", 2): "Faye (2015)",
-    ("airland11", 3): "Awasthi et al. (2013)",
+    ("airland11", 2): "Salehipour (2020)",
+    ("airland11", 3): "Salehipour (2020)",
     ("airland12", 1): "Salehipour et al. (2013)",
-    ("airland12", 2): "Awasthi et al. (2013)",
-    ("airland12", 3): "Awasthi et al. (2013)",
+    ("airland12", 2): "Salehipour (2020)",
+    ("airland12", 3): "Salehipour (2020)",
     ("airland13", 1): "Faye (2015)",
     ("airland13", 2): "Awasthi et al. (2013)",
-    ("airland13", 3): "Awasthi et al. (2013)",
+    ("airland13", 3): "Salehipour (2020)",
 }
 
 
